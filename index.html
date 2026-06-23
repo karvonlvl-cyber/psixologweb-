@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="uz" class="dark">
 <head>
@@ -385,6 +384,68 @@
             border-color: var(--border-hover);
             background: var(--bg-secondary);
             transform: scale(1.05);
+        }
+
+        /* --- RESPONSIVE HEADER MEDIA QUERIES (NEW) --- */
+        @media (max-width: 1024px) {
+            .nav-links {
+                gap: 24px;
+            }
+            .nav-links a {
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (max-width: 868px) {
+            .navbar-inner {
+                height: auto;
+                padding: 20px 0;
+                flex-direction: column;
+                gap: 16px;
+            }
+            .nav-links {
+                width: 100%;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 8px 20px;
+            }
+            .nav-links a {
+                font-size: 0.85rem;
+                padding: 4px 0;
+            }
+            .nav-actions {
+                width: 100%;
+                justify-content: center;
+                gap: 16px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .navbar-inner {
+                padding: 16px 0;
+                gap: 12px;
+            }
+            .logo {
+                font-size: 1.4rem;
+            }
+            .logo-symbol {
+                width: 28px;
+                height: 28px;
+            }
+            .nav-links {
+                gap: 6px 14px;
+            }
+            .nav-links a {
+                font-size: 0.8rem;
+            }
+            .btn-premium {
+                padding: 10px 20px;
+                font-size: 0.85rem;
+            }
+            .btn-toggle-round {
+                width: 38px;
+                height: 38px;
+            }
         }
 
         /* --- MAGNETIC BUTTON (PeachWeb Element) --- */
